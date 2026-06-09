@@ -1,0 +1,12 @@
+# Godot 4
+.godot/
+
+# Imported resources
+*.import
+
+# Exported builds
+builds/
+exports/
+
+# OS/editor noise
+.DS_Store
